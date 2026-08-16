@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 构建产物（便携版 zip / 打包输出不进仓库）
+dist/
+dist_onedir/
+build/
+*.spec
+DeepSeekPet-便携版.zip
+
+# 测试/临时
+.pet_test/
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
